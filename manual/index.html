@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<meta name="description" content="PHASEのBUILDから戦闘、ランダム解放、再編成までを実画面でたどるマニュアル">
+<title>PHASE — プレイガイド</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;background:#0c1011;color:#e6eeed}
+*{box-sizing:border-box}body{margin:0;font-size:17px;line-height:1.85;overflow-wrap:anywhere}main{width:min(100% - 40px,1040px);margin:auto;padding:32px 0 72px}a{color:#a6e4dc;text-underline-offset:4px}a:focus-visible{outline:2px solid #a6e4dc;outline-offset:4px}header{display:flex;gap:20px;align-items:center;justify-content:space-between}header span{letter-spacing:.2em;font-weight:600}nav{display:flex;gap:8px 22px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid #2a3838;font-size:14px}h1{font-size:clamp(26px,5vw,38px);line-height:1.4;margin:38px 0 18px}h2{font-size:25px;line-height:1.5;margin:64px 0 20px;scroll-margin-top:20px}h3{font-size:19px;margin:28px 0 12px;color:#b8cfcc}p,ul{max-width:780px}li{padding-left:4px;margin:9px 0}figure{margin:26px 0}img,svg.manual-flow{display:block;max-width:100%;height:auto;width:100%;border-radius:8px;background:#101516}.portrait{max-width:430px;margin-left:auto;margin-right:auto}figcaption{font-size:13px;color:#a4b9b6;line-height:1.7;margin:10px 0}code{font-family:ui-monospace,monospace;color:#c7e9e3}strong{color:#fff;font-weight:650}footer{border-top:1px solid #2a3838;margin-top:56px;padding-top:20px;color:#a4b9b6;font-size:13px}@media(max-width:520px){main{width:calc(100% - 28px);padding-top:20px}body{font-size:16px}h2{font-size:22px;margin-top:48px}nav{gap:10px 16px}figure{margin:20px 0}figcaption{font-size:12px}}
+</style></head><body><main><header><span>PHASE / MANUAL</span><a href="../">ゲームを開く</a></header><nav aria-label="目次"><a href="#section-1">01 / BUILDで準備する</a><a href="#section-4">02 / 経路を選んで行動する</a><a href="#section-6">03 / 結果と解放を確認する</a><a href="#section-7">04 / 解放品で再BUILDする</a></nav><h1 id="section-0">PHASE プレイガイド</h1>
+<p><strong>編成を決め、経路で位相を変え、戦闘後の解放を次の編成に使う</strong></p>
+<figure><svg class="manual-flow" width="720" height="330" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="BUILDから戦闘、結果、再BUILDへ戻る流れ">
+<rect width="720" height="330" fill="#101516"/>
+<g fill="none" stroke="#668381" stroke-width="2"><path d="M340 80H378m-12-8 12 8-12 8M540 140v48m-8-12 8 12 8-12M380 250h-38m12-8-12 8 12 8M180 190v-48m-8 12 8-12 8 12"/></g>
+<rect x="20" y="20" width="320" height="120" rx="14" fill="#192021" stroke="#3e5352"/><text x="42" y="62" font-family="system-ui,sans-serif" font-size="24" fill="#f0f5f5">01 / BUILD</text><text x="42" y="102" font-family="system-ui,sans-serif" font-size="19" fill="#b7cac8">3体を編成</text>
+<rect x="380" y="20" width="320" height="120" rx="14" fill="#192021" stroke="#3e5352"/><text x="402" y="62" font-family="system-ui,sans-serif" font-size="24" fill="#f0f5f5">02 / OPERATION + BATTLE</text><text x="402" y="102" font-family="system-ui,sans-serif" font-size="19" fill="#b7cac8">経路と行動を選ぶ</text>
+<rect x="380" y="190" width="320" height="120" rx="14" fill="#192021" stroke="#3e5352"/><text x="402" y="232" font-family="system-ui,sans-serif" font-size="24" fill="#f0f5f5">03 / RESULT</text><text x="402" y="272" font-family="system-ui,sans-serif" font-size="19" fill="#b7cac8">勝敗と新しい解放</text>
+<rect x="20" y="190" width="320" height="120" rx="14" fill="#192021" stroke="#3e5352"/><text x="42" y="232" font-family="system-ui,sans-serif" font-size="24" fill="#f0f5f5">04 / REBUILD</text><text x="42" y="272" font-family="system-ui,sans-serif" font-size="19" fill="#b7cac8">解放品で組み直す</text>
+</svg></figure>
+<h2 id="section-1">01 / BUILDで準備する</h2>
+<h3 id="section-2">最初の装備を受け取る</h3>
+<figure><a href="images/starter.png" target="_blank" rel="noopener noreferrer"><img src="images/starter.png" alt="初回解放: ①ARMSと②GEARの追加品を確認し、③CLOSE / ESCでBUILDへ進む" width="1120" height="780" loading="lazy"></a><figcaption>初回解放: ①ARMSと②GEARの追加品を確認し、③CLOSE / ESCでBUILDへ進む</figcaption></figure>
+<p>新規開始時は、固定の初期装備に加えてARMSとGEARを各5種解放する。<br>一覧は今回増えた装備だけを表示する。<br><strong>CLOSE / ESC</strong>で閉じると、すぐに編成を試せる。</p>
+<h3 id="section-3">3体の構成を決める</h3>
+<figure><a href="images/build.png" target="_blank" rel="noopener noreferrer"><img src="images/build.png" alt="BUILD: ①UNIT、②COREとCLASS、③ARMSとGEAR、④OPERATION、⑤STARTの順に確認する" width="1320" height="810" loading="lazy"></a><figcaption>BUILD: ①UNIT、②COREとCLASS、③ARMSとGEAR、④OPERATION、⑤STARTの順に確認する</figcaption></figure>
+<ol><li><strong>UNIT 1 / 2 / 3</strong>で編集中のユニットを切り替える</li><li><strong>CORE / TOTAL 100</strong>と<strong>CLASS</strong>で基本の配分とリングの並びを決める</li><li><strong>ARMS / GEAR</strong>を選び、必要なら<strong>MUTATION</strong>と<strong>SKILLS</strong>を変更する</li><li><strong>OPERATION</strong>で作戦と勝利条件を確認する</li><li><strong>START</strong>で戦闘を始める</li></ol>
+<p>最初は初期構成のままでも始められる。<br><strong>ENEMY CPU</strong>は初期状態でON。OFFなら敵側も手動になる。</p>
+<figure><a href="images/equipment.png" target="_blank" rel="noopener noreferrer"><img src="images/equipment.png" alt="ARMSの選択: ①能力で絞り込み、②候補の配分とリングを比較し、③APPLYで装備する" width="1280" height="820" loading="lazy"></a><figcaption>ARMSの選択: ①能力で絞り込み、②候補の配分とリングを比較し、③APPLYで装備する</figcaption></figure>
+<p>装備名を選ぶと候補画面が開く。<br>選べる候補をプレビューし、<strong>APPLY</strong>で確定する。<br><strong>CANCEL / Esc</strong>は元の装備を維持する。<br>未解放の候補は表示されるが、装備できない。</p>
+<figure><a href="images/operation.png" target="_blank" rel="noopener noreferrer"><img src="images/operation.png" alt="OPERATION: ①作戦を選び、②目的と図を確認し、③APPLYで決める" width="1280" height="820" loading="lazy"></a><figcaption>OPERATION: ①作戦を選び、②目的と図を確認し、③APPLYで決める</figcaption></figure>
+<p><strong>01 / INTERFERENCE</strong>は敵全滅で勝利する作戦。<br><strong>02 / SEVERANCE</strong>は、図で示す味方を守りながら指定の敵を倒す作戦。<br>対象は紋章で示され、同じ紋章が戦闘画面にも出る。</p>
+<h2 id="section-4">02 / 経路を選んで行動する</h2>
+<figure><a href="images/route.png" target="_blank" rel="noopener noreferrer"><img src="images/route.png" alt="TURN 07の経路選択: ①現在手番の角枠から白い番号順に進み、②PREVIEWで着地点を比べ、③右側で行動の説明を確認する" width="1920" height="1080" loading="lazy"></a><figcaption>TURN 07の経路選択: ①現在手番の角枠から白い番号順に進み、②PREVIEWで着地点を比べ、③右側で行動の説明を確認する</figcaption></figure>
+<p>角枠があるユニットが現在手番。<br>空いた上下左右のマスを順に選び、白い番号で経路を作る。<br>移動でGEARとARMSが回り、位相の重なりで攻撃や回復、耐性が変わる。<br>経路の選択中は<strong>PREVIEW</strong>で着地後を確認する。<br>行動選択へ進むと、右側にも移動後のリングが表示される。</p>
+<figure><a href="images/preview.png" target="_blank" rel="noopener noreferrer"><img src="images/preview.png" alt="同じフレームの拡大: 盤面の移動前とPREVIEWの移動後。経路によるリングの回転を比較できる" width="600" height="300" loading="lazy"></a><figcaption>同じフレームの拡大: 盤面の移動前とPREVIEWの移動後。経路によるリングの回転を比較できる</figcaption></figure>
+<figure><a href="images/route-detail.png" target="_blank" rel="noopener noreferrer"><img src="images/route-detail.png" alt="経路の拡大: 1→2→3と空いたマスを選び、終点3をダブルクリックする" width="520" height="260" loading="lazy"></a><figcaption>経路の拡大: 1→2→3と空いたマスを選び、終点3をダブルクリックする</figcaption></figure>
+<figure><a href="images/action.png" target="_blank" rel="noopener noreferrer"><img src="images/action.png" alt="ACTION: ①WAIT、②使える行動、③BACK。灰色の行動は有効な対象がいない" width="550" height="480" loading="lazy"></a><figcaption>ACTION: ①WAIT、②使える行動、③BACK。灰色の行動は有効な対象がいない</figcaption></figure>
+<p><strong>経路の終点をダブルクリック</strong>すると、移動後に使える行動を選べる。<br>移動なしなら、手番ユニット自身をダブルクリックして<strong>WAIT</strong>だけを選ぶ。<br>WAITは次の手番までの待ちが通常の半分になる。</p>
+<figure><a href="images/target.png" target="_blank" rel="noopener noreferrer"><img src="images/target.png" alt="対象選択: 強調された範囲の有効なユニットを選ぶと確定する" width="1920" height="1080" loading="lazy"></a><figcaption>対象選択: 強調された範囲の有効なユニットを選ぶと確定する</figcaption></figure>
+<p><strong>DAMAGE / HEAL</strong>などは、行動を選んでから有効な対象を選ぶ。<br><strong>対象を選んだ時点で確定し、移動から行動まで続けて再生される</strong>。<br>WAITなど対象選択が不要な行動は、その行動ボタンで確定する。<br>確定前は<strong>BACK / Esc</strong>で戻り、経路や行動を選び直せる。</p>
+<h3 id="section-5">スマートフォンの操作</h3>
+<figure class="portrait"><a href="images/mobile.png" target="_blank" rel="noopener noreferrer"><img src="images/mobile.png" alt="縦画面の戦闘: 上から手番とPREVIEW、盤面、作戦とユニット情報。下部にシステムメニューがある" width="430" height="800" loading="lazy"></a><figcaption>縦画面の戦闘: 上から手番とPREVIEW、盤面、作戦とユニット情報。下部にシステムメニューがある</figcaption></figure>
+<p>クリックはタップ、ダブルクリックは<strong>同じマスへのダブルタップ</strong>に置き換える。<br>スワイプで経路を描かず、マスを一つずつ選ぶ。<br>縦のBUILDは下へスクロールして装備と作戦を選べる。</p>
+<h2 id="section-6">03 / 結果と解放を確認する</h2>
+<figure><a href="images/result.png" target="_blank" rel="noopener noreferrer"><img src="images/result.png" alt="RESULTの例: ①DEFEATでも②新規解放がある場合がある。③RETURN TO BUILDで戻る" width="860" height="540" loading="lazy"></a><figcaption>RESULTの例: ①DEFEATでも②新規解放がある場合がある。③RETURN TO BUILDで戻る</figcaption></figure>
+<p><strong>VICTORY</strong>が勝利、<strong>DEFEAT</strong>が敗北。<br>勝敗の下に、今回新しく解放した装備、スキル、MUTATIONが表示される。<br>通常の戦闘終了時に<strong>0〜2件をランダムに抽選</strong>するため、何も増えない場合もある。<br>この例では敗北後にARMSとGEARが解放されている。</p>
+<p><strong>RETURN TO BUILD</strong>で再編成へ戻る。<br>戦闘中の<strong>RESTART</strong>は結果を確定せずBUILDへ戻る操作で、報酬を受け取る操作ではない。</p>
+<h2 id="section-7">04 / 解放品で再BUILDする</h2>
+<figure><a href="images/rebuild.png" target="_blank" rel="noopener noreferrer"><img src="images/rebuild.png" alt="再BUILD: ①今回増えたARMSを候補で選び、②APPLYで編成に反映する" width="1280" height="820" loading="lazy"></a><figcaption>再BUILD: ①今回増えたARMSを候補で選び、②APPLYで編成に反映する</figcaption></figure>
+<p>結果に出たカテゴリを開き、新しい候補を比較する。<br>装備は<strong>ARMS / GEAR</strong>、スキルは<strong>SKILLS</strong>、リングの並びは<strong>CLASS / MUTATION</strong>で確認できる。<br>解放品は編成で共有するが、装備はUNITごとに選ぶ。<br>変更して<strong>START</strong>を押せば、同じ流れでもう一戦始められる。</p>
+<p><strong>WebデモはSAVE / LOADが無効</strong>。<br>編成と解放は同じページを開いている間だけ残り、ページを閉じたり再読み込みしたりすると新規開始になる。</p>
+<p>図中のアイコンにはLucideの素材を含む。<br><a href="../assets/lucide/LICENSE">ライセンス原文</a>と<a href="../assets/lucide/NOTICE.md">出典</a>を参照できる。</p><footer>図は同じルールの日本語表示による実ゲーム画面<br>画像を選ぶと原寸で確認できる</footer></main></body></html>
