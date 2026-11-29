@@ -5,3 +5,11 @@
 @media(max-width:600px){.flow{grid-template-columns:1fr;gap:20px}.flow a{padding:12px 16px}.flow b{font-size:16px}.flow span{font-size:13px}.flow a:not(:last-child)::after{content:"↓";right:50%;top:auto;bottom:-22px;font-size:16px}}
 
 .callout{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:#d5f1eb;stroke-width:3}
+
+/* 縦の凡例は番号も本文と同じ太字にし、図中の丸い番号とは区別する。 */
+@media(max-width:600px) and (orientation:portrait){
+  .key-title{display:block;font-weight:700;color:#fff}
+  .key-title .badge{display:inline;width:auto;height:auto;border:0;border-radius:0;margin:0;padding:0;font:inherit;color:inherit;vertical-align:baseline}
+  .key-title .badge::after{content:" "}
+  .key-title b{font-weight:inherit}
+}
